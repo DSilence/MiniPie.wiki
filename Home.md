@@ -1,8 +1,8 @@
 Welcome to the MiniPie wiki!
 Below are the list of features 
 
-#Fully functional miniplayer
-Minipie is a fully functional miniplayer capable of controlling the playback, displaying the album art, etc.
+#Fully functional miniplayer for Spotify
+Minipie is a fully functional miniplayer capable of controlling the playback, displaying the album art, etc. Note that it does require Spotify app to be running as well.
 
 #Hotkeys support
 Right-click the minipie icon or window and go to hotkey menu. With hotkeys, you can control your playback even when minipie is minimized.
