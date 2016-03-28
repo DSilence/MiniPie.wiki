@@ -1,6 +1,8 @@
 Welcome to the MiniPie wiki!
 Below are the list of features 
 
+NOTE: This is not a standalone client. Works only with official spotify client! You need to have official spotify client installed!
+
 #Fully functional miniplayer for Spotify
 Minipie is a fully functional miniplayer capable of controlling the playback, displaying the album art, etc. Note that it does require Spotify app to be running as well.
 
